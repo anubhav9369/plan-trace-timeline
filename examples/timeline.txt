@@ -1,0 +1,15 @@
+Timeline: 8 events, 3 steps, span 23h 00m
+
+2026-12-10
+  09:00:00  s1     propose   text   [plan.md] -- draft the summary
+  09:04:30  s1     approve   text   (+4m 30s) -- looks right
+  09:05:00  s2     propose   audio  (+30s) [voice-note.mp3] -- read it back
+  11:20:00  s2     approve   audio  (+2h 15m) -- approved after lunch  <-- long gap
+  11:21:00  s3     propose   text   (+1m 00s) -- send to the team
+  11:22:15  s3     approve   text   (+1m 15s) -- send it
+  11:22:40  s3     send      text   (+25s) [sent.log] -- delivered
+
+2026-12-11
+  08:00:00  s1     review    text   (+20h 37m) -- next-day check  <-- long gap
+
+Long gaps (>1h 00m): 2

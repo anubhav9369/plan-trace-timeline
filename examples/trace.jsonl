@@ -1,0 +1,8 @@
+{"step_id": "s1", "ts": "2026-12-10T09:00:00Z", "modality": "text", "kind": "propose", "ref": "plan.md", "note": "draft the summary"}
+{"step_id": "s1", "ts": "2026-12-10T09:04:30Z", "modality": "text", "kind": "approve", "ref": null, "note": "looks right"}
+{"step_id": "s2", "ts": "2026-12-10T09:05:00Z", "modality": "audio", "kind": "propose", "ref": "voice-note.mp3", "note": "read it back"}
+{"step_id": "s2", "ts": "2026-12-10T11:20:00Z", "modality": "audio", "kind": "approve", "ref": null, "note": "approved after lunch"}
+{"step_id": "s3", "ts": "2026-12-10T11:21:00Z", "modality": "text", "kind": "propose", "ref": null, "note": "send to the team"}
+{"step_id": "s3", "ts": "2026-12-10T11:22:15Z", "modality": "text", "kind": "approve", "ref": null, "note": "send it"}
+{"step_id": "s3", "ts": "2026-12-10T11:22:40Z", "modality": "text", "kind": "send", "ref": "sent.log", "note": "delivered"}
+{"step_id": "s1", "ts": "2026-12-11T08:00:00Z", "modality": "text", "kind": "review", "ref": null, "note": "next-day check"}
